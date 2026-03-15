@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ecolytiq - AI-powered smart home energy optimization software. Lower your bills and save the planet with real-time energy monitoring.">
+    <title>Ecolytiq | Smart Home Energy Optimization</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 4C20 4 8 18 8 26C8 31.523 13.582 36 20 36C26.418 36 32 31.523 32 26C32 18 20 4 20 4Z" fill="#2ECC71"/>
+                    <path d="M20 8C20 8 12 18 12 24C12 27.314 15.582 30 20 30C24.418 30 28 27.314 28 24C28 18 20 8 20 8Z" fill="#1E8449"/>
+                </svg>
+                <span class="logo-text">Ecolytiq</span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#how-it-works" class="nav-link">How it Works</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-primary">Try Free</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        Lower Your Bills.<br>
+                        <span class="highlight">Save the Planet.</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Ecolytiq: The AI-powered software that optimizes your home energy use in real-time. 
+                        Reduce consumption by up to 35% without changing your lifestyle.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#how-it-works" class="btn btn-primary btn-large">Learn More</a>
+                        <a href="#features" class="btn btn-secondary btn-large">Explore Features</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">35%</span>
+                            <span class="stat-label">Avg. Energy Savings</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Homes Optimized</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">AI Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image-container">
+                        <!-- Abstract dashboard illustration -->
+                        <div class="dashboard-mockup">
+                            <div class="dashboard-header">
+                                <div class="dashboard-dot"></div>
+                                <div class="dashboard-dot"></div>
+                                <div class="dashboard-dot"></div>
+                            </div>
+                            <div class="dashboard-content">
+                                <div class="dashboard-chart">
+                                    <svg viewBox="0 0 200 100" class="chart-svg">
+                                        <path class="chart-line" d="M0,80 Q30,70 50,50 T100,40 T150,25 T200,15" />
+                                        <defs>
+                                            <linearGradient id="chartGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#2ECC71;stop-opacity:0.3" />
+                                                <stop offset="100%" style="stop-color:#2ECC71;stop-opacity:0" />
+                                            </linearGradient>
+                                        </defs>
+                                        <path class="chart-area" d="M0,80 Q30,70 50,50 T100,40 T150,25 T200,15 L200,100 L0,100 Z" fill="url(#chartGradient)" />
+                                    </svg>
+                                </div>
+                                <div class="dashboard-metrics">
+                                    <div class="metric-card">
+                                        <span class="metric-value">2.4 kWh</span>
+                                        <span class="metric-label">Current Usage</span>
+                                    </div>
+                                    <div class="metric-card">
+                                        <span class="metric-value">-28%</span>
+                                        <span class="metric-label">vs. Last Month</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Floating elements -->
+                        <div class="floating-card card-1">
+                            <svg class="floating-icon" viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="#2ECC71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Optimizing...</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <svg class="floating-icon" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2V4M12 20V22M4.93 4.93L6.34 6.34M17.66 17.66L19.07 19.07M2 12H4M20 12H22M4.93 19.07L6.34 17.66M17.66 6.34L19.07 4.93" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="12" cy="12" r="5" stroke="#2ECC71" stroke-width="2"/>
+                            </svg>
+                            <span>$47 Saved</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose Ecolytiq?</h2>
+                    <p class="section-subtitle">Intelligent features that make saving energy effortless</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <rect x="6" y="10" width="36" height="28" rx="3" stroke="#2ECC71" stroke-width="2"/>
+                                <path d="M16 24L22 30L32 18" stroke="#2ECC71" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Real-time Monitoring</h3>
+                        <p class="feature-description">
+                            Track your energy consumption live with detailed insights. 
+                            See exactly where and when you're using power.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="18" stroke="#2ECC71" stroke-width="2"/>
+                                <path d="M24 14V24L30 30" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">AI Optimization</h3>
+                        <p class="feature-description">
+                            Our machine learning algorithms learn your habits and automatically 
+                            adjust settings for maximum efficiency.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4L28 16H40L30 24L34 36L24 28L14 36L18 24L8 16H20L24 4Z" stroke="#2ECC71" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Automated Savings</h3>
+                        <p class="feature-description">
+                            Set it and forget it. Ecolytiq automatically optimizes 
+                            your devices during peak hours to reduce costs.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <rect x="8" y="8" width="32" height="32" rx="4" stroke="#2ECC71" stroke-width="2"/>
+                                <path d="M16 24H32M24 16V32" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Smart Device Integration</h3>
+                        <p class="feature-description">
+                            Connect with 100+ smart home devices. Control everything 
+                            from one unified, intelligent dashboard.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <path d="M24 6C14 6 6 14 6 24C6 34 14 42 24 42C34 42 42 34 42 24" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M24 14V24L30 28" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Usage Reports</h3>
+                        <p class="feature-description">
+                            Get detailed weekly and monthly reports. Understand your 
+                            patterns and track your environmental impact.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="18" r="8" stroke="#2ECC71" stroke-width="2"/>
+                                <path d="M12 42C12 34 16 30 24 30C32 30 36 34 36 42" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Carbon Footprint Tracker</h3>
+                        <p class="feature-description">
+                            See your environmental impact in real-time. 
+                            Celebrate milestones as you reduce your carbon footprint.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">How It Works</h2>
+                    <p class="section-subtitle">Get started with energy optimization in three simple steps</p>
+                </div>
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Connect Your Devices</h3>
+                            <p class="step-description">
+                                Link your smart meters, thermostats, and compatible devices to Ecolytiq. 
+                                Our platform supports 100+ brands and integrates seamlessly.
+                            </p>
+                        </div>
+                        <div class="step-visual">
+                            <svg viewBox="0 0 80 80" fill="none">
+                                <rect x="20" y="20" width="40" height="40" rx="8" stroke="#2ECC71" stroke-width="2"/>
+                                <circle cx="40" cy="35" r="4" fill="#2ECC71"/>
+                                <path d="M32 50H48" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-connector">
+                        <svg viewBox="0 0 20 60" fill="none">
+                            <path d="M10 0V60" stroke="#2ECC71" stroke-width="2" stroke-dasharray="4 4"/>
+                            <polygon points="10,60 5,50 15,50" fill="#2ECC71"/>
+                        </svg>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3 class="step-title">AI Analyzes Your Usage</h3>
+                            <p class="step-description">
+                                Our AI studies your energy patterns, identifies waste, and creates 
+                                a personalized optimization strategy within 48 hours.
+                            </p>
+                        </div>
+                        <div class="step-visual">
+                            <svg viewBox="0 0 80 80" fill="none">
+                                <circle cx="40" cy="40" r="25" stroke="#2ECC71" stroke-width="2"/>
+                                <path d="M40 25V40L50 45" stroke="#2ECC71" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="step-connector">
+                        <svg viewBox="0 0 20 60" fill="none">
+                            <path d="M10 0V60" stroke="#2ECC71" stroke-width="2" stroke-dasharray="4 4"/>
+                            <polygon points="10,60 5,50 15,50" fill="#2ECC71"/>
+                        </svg>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Enjoy Automatic Savings</h3>
+                            <p class="step-description">
+                                Sit back as Ecolytiq automatically adjusts your devices for optimal 
+                                efficiency. Watch your bills drop month after month.
+                            </p>
+                        </div>
+                        <div class="step-visual">
+                            <svg viewBox="0 0 80 80" fill="none">
+                                <path d="M40 10L44 28H62L48 40L54 58L40 46L26 58L32 40L18 28H36L40 10Z" stroke="#2ECC71" stroke-width="2" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">What Our Users Say</h2>
+                    <p class="section-subtitle">Join thousands of satisfied homeowners saving with Ecolytiq</p>
+                </div>
+                <div class="testimonials-container">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "Ecolytiq cut our electricity bill by 40% in just two months. The AI learns when we're home and adjusts everything automatically. It's like having an energy expert living in your walls."
+                            </p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>SM</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah Mitchell</span>
+                                <span class="author-location">Portland, Oregon</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "As a tech enthusiast, I love the detailed analytics. But my wife loves it even more because she doesn't have to think about it. The app just works, and we're saving $60+ every month."
+                            </p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>JR</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">James Rodriguez</span>
+                                <span class="author-location">Austin, Texas</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                                </svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "The carbon footprint tracker motivated our family to be more conscious. We've reduced our emissions by 2 tons this year, and the kids love competing to save more energy!"
+                            </p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <span>EC</span>
+                            </div>
+                            <div class="author-info">
+                                <span class="author-name">Emily Chen</span>
+                                <span class="author-location">San Francisco, CA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta" id="contact">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Go Green?</h2>
+                    <p class="cta-subtitle">
+                        Join our pilot program and get 3 months free. 
+                        Start saving money and the planet today.
+                    </p>
+                    <form class="cta-form" id="ctaForm">
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Enter your email" required class="form-input">
+                            <button type="submit" class="btn btn-primary btn-large">Sign Up Free</button>
+                        </div>
+                        <p class="form-note">No credit card required. Free pilot for early adopters.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 4C20 4 8 18 8 26C8 31.523 13.582 36 20 36C26.418 36 32 31.523 32 26C32 18 20 4 20 4Z" fill="#2ECC71"/>
+                            <path d="M20 8C20 8 12 18 12 24C12 27.314 15.582 30 20 30C24.418 30 28 27.314 28 24C28 18 20 8 20 8Z" fill="#1E8449"/>
+                        </svg>
+                        <span class="logo-text">Ecolytiq</span>
+                    </a>
+                    <p class="footer-tagline">Smart energy for a sustainable future.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#how-it-works">How it Works</a></li>
+                            <li><a href="#">Pricing</a></li>
+                            <li><a href="#">Integrations</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">API Docs</a></li>
+                            <li><a href="#">Community</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ecolytiq Inc. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
